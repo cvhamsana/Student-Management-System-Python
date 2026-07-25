@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding: 40px;
+}
+
+
+/* Main Container */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 45px;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+
+h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+
+
+/* Inputs */
+
+input {
+    width: 190px;
+    padding: 14px;
+    margin: 8px;
+
+    border-radius: 15px;
+    border: none;
+
+    background: rgba(255,255,255,0.9);
+    color: #333;
+
+    outline: none;
+}
+
+
+input:focus {
+    box-shadow: 0 0 10px #00e5ff;
+}
+
+
+
+/* Buttons */
+
+button {
+
+    padding: 13px 25px;
+    border-radius: 30px;
+    border: none;
+
+    background: linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff
+    );
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 8px 20px rgba(0,198,255,0.5);
+
+}
+
+
+
+/* Table */
+
+
+table {
+
+    width:100%;
+    border-collapse: collapse;
+    overflow:hidden;
+    border-radius:15px;
+
+}
+
+
+
+th {
+
+    background:
+    linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    color:white;
+
+    padding:15px;
+
+    font-size:17px;
+
+}
+
+
+
+td {
+
+    padding:14px;
+
+    text-align:center;
+
+    color:white;
+
+    border-bottom:
+    1px solid rgba(255,255,255,0.2);
+
+}
+
+
+
+tr:hover {
+
+    background:
+    rgba(255,255,255,0.15);
+
+}
+
+
+
+/* Delete Button */
+
+.delete {
+
+    background:
+    linear-gradient(
+        135deg,
+        #ff416c,
+        #ff4b2b
+    );
+
+}
+
+
+
+.delete:hover {
+
+    box-shadow:
+    0 8px 20px rgba(255,65,108,0.5);
+
+}
+
+
+
+/* Update Button */
+
+.update {
+
+    background:
+    linear-gradient(
+        135deg,
+        #f7971e,
+        #ffd200
+    );
+
+    color:#333;
+
+}
+
+
+
+.update:hover {
+
+    box-shadow:
+    0 8px 20px rgba(255,210,0,0.5);
+
+}
+
+
+
+/* Exit Button */
+
+.exit {
+
+    background:
+    linear-gradient(
+        135deg,
+        #434343,
+        #000000
+    );
+
+    display:block;
+
+    margin:auto;
+
+}
+
+
+
+.exit:hover {
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.5);
+
+}
+
+
+/* Links */
+
+a {
+
+    text-decoration:none;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:800px){
+
+    input{
+
+        width:100%;
+
+    }
+
+
+    table{
+
+        font-size:12px;
+
+    }
+
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+}
